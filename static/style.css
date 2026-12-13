@@ -1,0 +1,85 @@
+@layer base {
+    body {
+        background-color: #090605;
+        color: #EDE3D5;
+        font-family: 'Inter', sans-serif;
+    }
+}
+
+.ambient-brown-bg {
+    background-color: #090605;
+    background-image:
+        radial-gradient(circle at 50% 10%, rgba(180, 128, 52, 0.06), transparent 55%),
+        radial-gradient(circle at 18% 85%, rgba(92, 52, 22, 0.08), transparent 50%),
+        radial-gradient(circle at 85% 75%, rgba(68, 38, 16, 0.07), transparent 50%);
+}
+
+.font-serif-editorial {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-arabic {
+    font-family: 'Amiri', serif;
+}
+
+.surface-brown {
+    background-color: #110C09;
+    border-color: #241912;
+}
+
+.accent-gold {
+    color: #C9963E;
+}
+
+.text-brown-soft {
+    color: #9C8976;
+}
+
+.btn-gold {
+    background: linear-gradient(135deg, #D9AC58 0%, #BA8836 55%, #8F631E 100%);
+    color: #0D0806;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.btn-gold:hover {
+    filter: brightness(1.06);
+    transform: translateY(-1px);
+}
+
+.ornament-divider {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: #B58333;
+}
+
+.ornament-divider::before,
+.ornament-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(181, 131, 51, 0.3), transparent);
+}
+
+/* Filigrane calligraphique très sombre et discret en arrière-plan */
+.filigrane-floral {
+    background-image: url("../static/floral2.webp");
+    background-size: cover;
+    background-position: center;
+    opacity: 0.040;
+    filter: sepia(100%) saturate(130%) hue-rotate(-12deg) brightness(0.32);
+    mix-blend-mode: screen;
+
+}
+
+/* Filigrane calligraphique très sombre et discret en arrière-plan */
+.filigrane-calligraphie {
+    background-image: url("../static/calligraphie.jpeg");
+    background-size: cover;
+    background-position: center;
+    opacity: 0.038;
+    filter: sepia(100%) saturate(130%) hue-rotate(-12deg) brightness(0.32);
+    mix-blend-mode: screen;
+    -webkit-mask-image: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.85) 18%, rgba(0, 0, 0, 0) 72%);
+    mask-image: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.85) 18%, rgba(0, 0, 0, 0) 72%);
+}

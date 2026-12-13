@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dalia — Fiche Parfum & Alternatives</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../static/style.css">
+</head>
+<body class="min-h-screen flex flex-col">
+    <header class="border-b border-stone-200 bg-[#FAF9F6]">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="font-serif-editorial text-3xl font-bold tracking-wide">
+                DALIA<span class="accent-amber">.</span>
+            </a>
+            <nav class="flex items-center gap-6 text-sm font-medium">
+                <a href="index.html" class="hover:text-[#B67D46] transition">Recherche</a>
+                <a href="parfum.html" class="text-[#B67D46]">Fiche & Dupes</a>
+                <a href="atelier.html" class="px-4 py-2 rounded-full btn-amber">Créer mon parfum</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-1 max-w-5xl w-full mx-auto px-6 py-12">
+        <a href="index.html" class="inline-block text-xs text-stone-500 hover:text-[#B67D46] mb-6">
+            ← Retour à la recherche
+        </a>
+
+        <!-- Fiche principale du parfum -->
+        <section class="bg-white border border-stone-200 rounded-2xl p-8 mb-12">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 pb-6 border-b border-stone-100">
+                <div>
+                    <p class="text-xs uppercase tracking-widest accent-amber font-semibold mb-1">Dior</p>
+                    <h1 class="font-serif-editorial text-4xl font-semibold">Sauvage Eau de Toilette</h1>
+                </div>
+                <div class="text-left md:text-right">
+                    <p class="text-xs text-stone-400 uppercase tracking-wider">Prix moyen</p>
+                    <p class="font-serif-editorial text-3xl font-bold">105 €</p>
+                </div>
+            </div>
+
+            <!-- Pyramide olfactive -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-6">
+                <div class="bg-[#FAF9F6] rounded-xl p-5 border border-stone-100">
+                    <p class="text-xs uppercase tracking-wider text-stone-400 font-semibold mb-1">Notes de tête</p>
+                    <p class="text-sm font-medium">Bergamote de Calabre</p>
+                </div>
+                <div class="bg-[#FAF9F6] rounded-xl p-5 border border-stone-100">
+                    <p class="text-xs uppercase tracking-wider text-stone-400 font-semibold mb-1">Notes de cœur</p>
+                    <p class="text-sm font-medium">Lavande, Poivre du Sichuan</p>
+                </div>
+                <div class="bg-[#FAF9F6] rounded-xl p-5 border border-stone-100">
+                    <p class="text-xs uppercase tracking-wider text-stone-400 font-semibold mb-1">Notes de fond</p>
+                    <p class="text-sm font-medium">Ambroxan, Cèdre</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Équivalents moins chers -->
+        <section>
+            <div class="flex items-baseline justify-between mb-6">
+                <h2 class="font-serif-editorial text-3xl font-semibold">Équivalents moins chers</h2>
+                <span class="text-xs text-stone-500">Triés par similarité olfactive</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <article class="bg-white border border-stone-200 rounded-xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xs uppercase tracking-wider text-stone-400">Lattafa</span>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-amber-50 text-[#B67D46]">
+                                80 % de ressemblance
+                            </span>
+                        </div>
+                        <h3 class="font-serif-editorial text-2xl font-semibold">Asad</h3>
+                        <p class="text-xs text-stone-500 mt-2">
+                            <strong class="text-stone-700">Notes :</strong> Poivre noir, Lavande, Vanille, Ambre
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-stone-100 flex items-center justify-between">
+                        <span class="font-semibold text-sm">28 €</span>
+                        <span class="text-xs text-emerald-700 font-medium">Économie estimée : 77 €</span>
+                    </div>
+                </article>
+
+                <article class="bg-white border border-stone-200 rounded-xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xs uppercase tracking-wider text-stone-400">Zara</span>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-amber-50 text-[#B67D46]">
+                                67 % de ressemblance
+                            </span>
+                        </div>
+                        <h3 class="font-serif-editorial text-2xl font-semibold">Sunrise On The Red Sand Dunes</h3>
+                        <p class="text-xs text-stone-500 mt-2">
+                            <strong class="text-stone-700">Notes :</strong> Bergamote, Gingembre, Ambre
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-stone-100 flex items-center justify-between">
+                        <span class="font-semibold text-sm">26 €</span>
+                        <span class="text-xs text-emerald-700 font-medium">Économie estimée : 79 €</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-stone-200 py-6 text-center text-xs text-stone-500">
+        Dalia — Projet Trophée NSI · Recherche, alternatives accessibles et atelier olfactif.
+    </footer>
+</body>
+</html>

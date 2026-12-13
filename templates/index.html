@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dalia — Haute Parfumerie & Essences</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../static/style.css">
+</head>
+<body class="min-h-screen flex flex-col ambient-brown-bg relative overflow-x-hidden">
+
+    <!-- Filigrane calligraphique très sombre et discret en arrière-plan -->
+    <div aria-hidden="true" class="pointer-events-none select-none fixed inset-0 z-0 filigrane-calligraphie"></div>
+
+    <!-- Barre de navigation opaque au-dessus du contenu -->
+    <header class="border-b border-[#241912] bg-[#090605] sticky top-0 z-30 shadow-lg">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="flex items-baseline gap-3 group">
+                <span class="font-serif-editorial text-3xl font-bold tracking-widest text-[#EDE3D5]">
+                    DALIA<span class="accent-gold">.</span>
+                </span>
+                <span class="font-arabic text-xl accent-gold/80">داليا</span>
+            </a>
+
+            <nav class="flex items-center gap-6 text-sm font-medium">
+                <a href="index.html" class="accent-gold font-semibold">Recherche</a>
+                <a href="atelier.html" class="px-5 py-2 rounded-full btn-gold font-semibold tracking-wide">
+                    Créer mon parfum
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-1 max-w-5xl w-full mx-auto px-6 py-14 relative z-10">
+
+        <!-- SECTION 1 : HERO & BARRE DE RECHERCHE CENTRALE -->
+        <section class="text-center max-w-2xl mx-auto mb-20 relative">
+            <!-- Signature calligraphique centrale sobre -->
+            <div class="flex flex-col items-center justify-center mb-6">
+                <span class="font-arabic text-5xl md:text-6xl accent-gold font-bold tracking-normal leading-none">
+                    داليا
+                </span>
+                <span class="w-16 h-px bg-gradient-to-r from-transparent via-[#B58333]/50 to-transparent mt-3"></span>
+            </div>
+
+            <h1 class="font-serif-editorial text-5xl md:text-6xl font-semibold leading-tight mb-5 text-[#EDE3D5]">
+                L'art du parfum, révélé par ses notes.
+            </h1>
+            <p class="text-brown-soft text-sm mb-9 max-w-lg mx-auto leading-relaxed">
+                Recherchez par <span class="text-[#EDE3D5] font-medium">nom de parfum</span>, <span class="text-[#EDE3D5] font-medium">fabricant</span> ou <span class="text-[#EDE3D5] font-medium">odeur</span> (oud, vanille, ambre, bergamote…) pour découvrir la fiche complète et les équivalents moins chers.
+            </p>
+
+            <!-- Barre de recherche multi-usage -->
+            <form action="#resultats" method="get" class="relative flex items-center bg-[#120D0A] border border-[#332319] rounded-full p-1.5 shadow-2xl focus-within:border-[#C9963E]">
+                <input
+                    type="text"
+                    name="q"
+                    placeholder="Nom du parfum, fabricant (Dior, Lattafa) ou odeur (Oud, Vanille)..."
+                    class="flex-1 pl-5 pr-3 py-3 bg-transparent text-sm text-[#EDE3D5] focus:outline-none placeholder:text-[#786655]"
+                >
+                <button type="submit" class="px-7 py-3 rounded-full text-sm font-semibold btn-gold tracking-wide">
+                    Rechercher
+                </button>
+            </form>
+
+            <!-- Suggestions rapides -->
+            <div class="mt-4 flex flex-wrap items-center justify-center gap-2 text-xs text-brown-soft">
+                <span>Suggestions :</span>
+                <a href="#resultats" class="px-3 py-1 rounded-full bg-[#110C09] border border-[#241912] hover:border-[#B58333] hover:text-[#C9963E] transition">Oud</a>
+                <a href="#resultats" class="px-3 py-1 rounded-full bg-[#110C09] border border-[#241912] hover:border-[#B58333] hover:text-[#C9963E] transition">Vanille</a>
+                <a href="#resultats" class="px-3 py-1 rounded-full bg-[#110C09] border border-[#241912] hover:border-[#B58333] hover:text-[#C9963E] transition">Lattafa</a>
+                <a href="#resultats" class="px-3 py-1 rounded-full bg-[#110C09] border border-[#241912] hover:border-[#B58333] hover:text-[#C9963E] transition">Baccarat Rouge</a>
+            </div>
+        </section>
+
+        <!-- Séparateur ornemental -->
+        <div class="ornament-divider mb-14">
+            <span class="font-arabic text-xl">❦</span>
+        </div>
+
+        <!-- SECTION 2 : PARFUMS LES PLUS POPULAIRES -->
+        <section class="mb-20">
+            <div class="flex items-baseline justify-between mb-8">
+                <div>
+                    <p class="text-xs uppercase tracking-[0.22em] accent-gold font-semibold mb-1">Sélection de la Maison</p>
+                    <h2 class="font-serif-editorial text-3xl font-semibold text-[#EDE3D5]">Les plus populaires</h2>
+                </div>
+                <span class="font-arabic text-xl text-[#786655]">الأكثر شهرة</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <a href="#resultats" class="group surface-brown hover:border-[#B58333] border rounded-2xl p-5 transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between text-[11px] uppercase tracking-wider text-brown-soft mb-2">
+                            <span>Maison Francis Kurkdjian</span>
+                            <span class="font-arabic text-base accent-gold">عود</span>
+                        </div>
+                        <h3 class="font-serif-editorial text-2xl font-semibold text-[#EDE3D5] group-hover:text-[#C9963E] transition">
+                            Baccarat Rouge 540
+                        </h3>
+                        <p class="text-xs text-brown-soft mt-3">
+                            Safran, Jasmin, Ambre gris, Cèdre
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-3 border-t border-[#1E140E] flex items-center justify-between text-xs">
+                        <span class="font-semibold text-[#EDE3D5]">~250 €</span>
+                        <span class="accent-gold font-medium">Voir les dupes →</span>
+                    </div>
+                </a>
+
+                <a href="#resultats" class="group surface-brown hover:border-[#B58333] border rounded-2xl p-5 transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between text-[11px] uppercase tracking-wider text-brown-soft mb-2">
+                            <span>Lattafa</span>
+                            <span class="font-arabic text-base accent-gold">عنبر</span>
+                        </div>
+                        <h3 class="font-serif-editorial text-2xl font-semibold text-[#EDE3D5] group-hover:text-[#C9963E] transition">
+                            Khamrah
+                        </h3>
+                        <p class="text-xs text-brown-soft mt-3">
+                            Cannelle, Noix de muscade, Praliné, Vanille
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-3 border-t border-[#1E140E] flex items-center justify-between text-xs">
+                        <span class="font-semibold text-[#EDE3D5]">~35 €</span>
+                        <span class="accent-gold font-medium">Voir les dupes →</span>
+                    </div>
+                </a>
+
+                <a href="#resultats" class="group surface-brown hover:border-[#B58333] border rounded-2xl p-5 transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between text-[11px] uppercase tracking-wider text-brown-soft mb-2">
+                            <span>Dior</span>
+                            <span class="font-arabic text-base accent-gold">مسك</span>
+                        </div>
+                        <h3 class="font-serif-editorial text-2xl font-semibold text-[#EDE3D5] group-hover:text-[#C9963E] transition">
+                            Sauvage EDT
+                        </h3>
+                        <p class="text-xs text-brown-soft mt-3">
+                            Bergamote, Lavande, Poivre, Ambroxan
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-3 border-t border-[#1E140E] flex items-center justify-between text-xs">
+                        <span class="font-semibold text-[#EDE3D5]">~105 €</span>
+                        <span class="accent-gold font-medium">Voir les dupes →</span>
+                    </div>
+                </a>
+
+                <a href="#resultats" class="group surface-brown hover:border-[#B58333] border rounded-2xl p-5 transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between text-[11px] uppercase tracking-wider text-brown-soft mb-2">
+                            <span>Parfums de Marly</span>
+                            <span class="font-arabic text-base accent-gold">ورد</span>
+                        </div>
+                        <h3 class="font-serif-editorial text-2xl font-semibold text-[#EDE3D5] group-hover:text-[#C9963E] transition">
+                            Delina
+                        </h3>
+                        <p class="text-xs text-brown-soft mt-3">
+                            Rose de Damas, Litchi, Pivoine, Vanille
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-3 border-t border-[#1E140E] flex items-center justify-between text-xs">
+                        <span class="font-semibold text-[#EDE3D5]">~230 €</span>
+                        <span class="accent-gold font-medium">Voir les dupes →</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- SECTION 3 : APERÇU APRÈS RECHERCHE -->
+        <section id="resultats" class="pt-10 border-t border-dashed border-[#2A1D15] scroll-mt-24">
+            <div class="mb-6 flex items-center justify-between">
+                <span class="text-xs uppercase tracking-widest px-3 py-1 rounded-full bg-[#16100C] border border-[#332319] accent-gold font-semibold">
+                    Aperçu Maquette : Après Recherche
+                </span>
+                <span class="text-xs text-[#786655]">Apparaît uniquement après une recherche</span>
+            </div>
+
+            <div class="surface-brown border rounded-2xl p-8 mb-8">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 pb-6 border-b border-[#1E140E]">
+                    <div>
+                        <p class="text-xs uppercase tracking-widest accent-gold font-semibold mb-1">Maison Francis Kurkdjian</p>
+                        <h3 class="font-serif-editorial text-4xl font-semibold text-[#EDE3D5]">Baccarat Rouge 540</h3>
+                    </div>
+                    <div class="text-left md:text-right">
+                        <p class="text-xs text-brown-soft uppercase tracking-wider">Prix moyen</p>
+                        <p class="font-serif-editorial text-3xl font-bold accent-gold">250 €</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-5 pt-6">
+                    <div class="bg-[#0C0806] rounded-xl p-4 border border-[#1E140E]">
+                        <p class="text-[11px] uppercase tracking-wider text-brown-soft font-semibold mb-1">Notes de tête</p>
+                        <p class="text-sm font-medium text-[#EDE3D5]">Safran, Jasmin d'Égypte</p>
+                    </div>
+                    <div class="bg-[#0C0806] rounded-xl p-4 border border-[#1E140E]">
+                        <p class="text-[11px] uppercase tracking-wider text-brown-soft font-semibold mb-1">Notes de cœur</p>
+                        <p class="text-sm font-medium text-[#EDE3D5]">Bois d'ambre, Ambre gris</p>
+                    </div>
+                    <div class="bg-[#0C0806] rounded-xl p-4 border border-[#1E140E]">
+                        <p class="text-[11px] uppercase tracking-wider text-brown-soft font-semibold mb-1">Notes de fond</p>
+                        <p class="text-sm font-medium text-[#EDE3D5]">Résine de sapin, Cèdre</p>
+                    </div>
+                </div>
+            </div>
+
+            <h4 class="font-serif-editorial text-2xl font-semibold text-[#EDE3D5] mb-4">Équivalents moins chers</h4>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <article class="surface-brown border rounded-xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xs uppercase tracking-wider text-brown-soft">Al Haramain</span>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-[#16100C] border border-[#332319] accent-gold">
+                                86 % de ressemblance
+                            </span>
+                        </div>
+                        <h5 class="font-serif-editorial text-2xl font-semibold text-[#EDE3D5]">Amber Oud Rouge</h5>
+                        <p class="text-xs text-brown-soft mt-2">
+                            <strong class="text-[#EDE3D5]">Notes :</strong> Safran, Jasmin, Ambre gris, Cèdre
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-[#1E140E] flex items-center justify-between">
+                        <span class="font-semibold text-sm text-[#EDE3D5]">55 €</span>
+                        <span class="text-xs text-amber-300/80 font-medium">Économie estimée : 195 €</span>
+                    </div>
+                </article>
+
+                <article class="surface-brown border rounded-xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xs uppercase tracking-wider text-brown-soft">Zara</span>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-[#16100C] border border-[#332319] accent-gold">
+                                75 % de ressemblance
+                            </span>
+                        </div>
+                        <h5 class="font-serif-editorial text-2xl font-semibold text-[#EDE3D5]">Red Temptation</h5>
+                        <p class="text-xs text-brown-soft mt-2">
+                            <strong class="text-[#EDE3D5]">Notes :</strong> Safran, Orange amère, Ambre, Mousse
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-[#1E140E] flex items-center justify-between">
+                        <span class="font-semibold text-sm text-[#EDE3D5]">23 €</span>
+                        <span class="text-xs text-amber-300/80 font-medium">Économie estimée : 227 €</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="border-t border-[#241912] py-8 text-center text-xs text-brown-soft relative z-10">
+        <p class="font-arabic text-lg accent-gold mb-1">داليا</p>
+        <p>Dalia — Projet Trophée NSI · Haute Parfumerie, Alternatives & Atelier Sur-Mesure.</p>
+    </footer>
+</body>
+</html>

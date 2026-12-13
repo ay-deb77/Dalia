@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dalia — Atelier de Création</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../static/style.css">
+</head>
+<body class="min-h-screen flex flex-col ambient-brown-bg relative overflow-x-hidden">
+
+    <!-- Un seul motif central très discret en arrière-plan -->
+    <div aria-hidden="true" class="pointer-events-none select-none fixed inset-0 flex items-center justify-center overflow-hidden opacity-[0.025]">
+        <svg viewBox="0 0 200 200" class="w-[620px] h-[620px] text-[#D4A24C]" fill="none" stroke="currentColor" stroke-width="0.9">
+            <circle cx="100" cy="100" r="88" />
+            <circle cx="100" cy="100" r="76" stroke-dasharray="3 4" />
+            <rect x="44" y="44" width="112" height="112" />
+            <rect x="44" y="44" width="112" height="112" transform="rotate(45 100 100)" />
+        </svg>
+    </div>
+
+    <header class="border-b border-[#32241B] bg-[#120D0A]/90 backdrop-blur-sm sticky top-0 z-10">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-full border border-[#C89646]/70 flex items-center justify-center bg-[#1E1510]">
+                    <span class="font-arabic text-base accent-gold leading-none pt-0.5">د</span>
+                </div>
+                <span class="font-serif-editorial text-3xl font-bold tracking-widest text-[#F3ECE0]">
+                    DALIA<span class="accent-gold">.</span>
+                </span>
+            </a>
+            <nav class="flex items-center gap-6 text-sm font-medium">
+                <a href="index.html" class="text-brown-soft hover:text-[#D4A24C] transition">Recherche</a>
+                <a href="atelier.html" class="px-5 py-2 rounded-full btn-gold font-semibold tracking-wide">Créer mon parfum</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-1 max-w-5xl w-full mx-auto px-6 py-14 relative z-10">
+        <section class="max-w-xl mb-10">
+            <p class="text-xs uppercase tracking-[0.25em] accent-gold font-semibold mb-2">
+                Atelier de Formulation · <span class="font-arabic text-base">مختبر العطور</span>
+            </p>
+            <h1 class="font-serif-editorial text-4xl md:text-5xl font-semibold text-[#F3ECE0] mb-3">
+                Composez votre sillage sur-mesure.
+            </h1>
+            <p class="text-sm text-brown-soft leading-relaxed">
+                Choisissez une note de tête, une note de cœur, une note de fond et l'intensité souhaitée pour calculer une formule de 50 ml.
+            </p>
+        </section>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+            <form action="#" method="post" class="surface-brown border rounded-2xl p-7 space-y-5">
+                <div>
+                    <label for="note_tete" class="block text-xs font-semibold uppercase tracking-wider text-brown-soft mb-2">
+                        Note de tête (ouverture)
+                    </label>
+                    <select id="note_tete" name="note_tete" class="w-full px-3.5 py-2.5 rounded-xl border border-[#3E2D21] bg-[#140E0B] text-sm text-[#F3ECE0]">
+                        <option value="Bergamote">Bergamote</option>
+                        <option value="Safran">Safran</option>
+                        <option value="Poivre noir">Poivre noir</option>
+                        <option value="Mandarine">Mandarine</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="note_coeur" class="block text-xs font-semibold uppercase tracking-wider text-brown-soft mb-2">
+                        Note de cœur (caractère)
+                    </label>
+                    <select id="note_coeur" name="note_coeur" class="w-full px-3.5 py-2.5 rounded-xl border border-[#3E2D21] bg-[#140E0B] text-sm text-[#F3ECE0]">
+                        <option value="Rose de Damas">Rose de Damas</option>
+                        <option value="Jasmin">Jasmin</option>
+                        <option value="Lavande">Lavande</option>
+                        <option value="Cannelle">Cannelle</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="note_fond" class="block text-xs font-semibold uppercase tracking-wider text-brown-soft mb-2">
+                        Note de fond (tenue)
+                    </label>
+                    <select id="note_fond" name="note_fond" class="w-full px-3.5 py-2.5 rounded-xl border border-[#3E2D21] bg-[#140E0B] text-sm text-[#F3ECE0]">
+                        <option value="Oud">Bois de Oud</option>
+                        <option value="Ambre">Ambre</option>
+                        <option value="Vanille">Vanille</option>
+                        <option value="Musc blanc">Musc blanc</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="intensite" class="block text-xs font-semibold uppercase tracking-wider text-brown-soft mb-2">
+                        Concentration
+                    </label>
+                    <select id="intensite" name="intensite" class="w-full px-3.5 py-2.5 rounded-xl border border-[#3E2D21] bg-[#140E0B] text-sm text-[#F3ECE0]">
+                        <option value="Leger">Eau de Toilette (12 % — léger)</option>
+                        <option value="Intense" selected>Eau de Parfum (20 % — intense)</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="w-full py-3 rounded-full text-sm font-semibold btn-gold tracking-wide">
+                    Calculer ma formule
+                </button>
+            </form>
+
+            <aside class="surface-brown border rounded-2xl p-7">
+                <div class="flex items-center justify-between mb-1">
+                    <p class="text-xs uppercase tracking-widest accent-gold font-semibold">Formule calculée</p>
+                    <span class="font-arabic text-xl accent-gold">داليا</span>
+                </div>
+                <h2 class="font-serif-editorial text-2xl font-semibold text-[#F3ECE0] mb-5">Flacon de 50 ml · Eau de Parfum</h2>
+
+                <ul class="space-y-3 text-sm border-y border-[#2A1E16] py-4 mb-5">
+                    <li class="flex justify-between">
+                        <span class="text-brown-soft">Essence — Bergamote (tête)</span>
+                        <span class="font-semibold text-[#F3ECE0]">3 ml</span>
+                    </li>
+                    <li class="flex justify-between">
+                        <span class="text-brown-soft">Essence — Rose de Damas (cœur)</span>
+                        <span class="font-semibold text-[#F3ECE0]">4 ml</span>
+                    </li>
+                    <li class="flex justify-between">
+                        <span class="text-brown-soft">Essence — Bois de Oud (fond)</span>
+                        <span class="font-semibold text-[#F3ECE0]">3 ml</span>
+                    </li>
+                    <li class="flex justify-between">
+                        <span class="text-brown-soft">Alcool de parfumerie</span>
+                        <span class="font-semibold text-[#F3ECE0]">40 ml</span>
+                    </li>
+                </ul>
+
+                <div class="bg-[#140E0B] rounded-xl p-4 border border-[#2A1E16]">
+                    <p class="text-[11px] uppercase tracking-wider text-brown-soft font-semibold mb-1">
+                        Création existante la plus proche
+                    </p>
+                    <p class="text-sm font-semibold text-[#F3ECE0]">Oud Ispahan — Dior <span class="accent-gold">(67 %)</span></p>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="border-t border-[#32241B] py-8 text-center text-xs text-brown-soft relative z-10">
+        <p class="font-arabic text-lg accent-gold mb-1">داليا</p>
+        <p>Dalia — Projet Trophée NSI · Haute Parfumerie, Alternatives & Atelier Sur-Mesure.</p>
+    </footer>
+</body>
+</html>

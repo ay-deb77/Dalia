@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Dalia — Parfumerie & Création{% endblock %}</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../static/style.css">
+</head>
+<body class="min-h-screen flex flex-col">
+    <!-- Barre de navigation -->
+    <header class="border-b border-stone-200 bg-[#FAF9F6]">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="font-serif-editorial text-3xl font-bold tracking-wide">
+                DALIA<span class="accent-amber">.</span>
+            </a>
+            <nav class="flex items-center gap-6 text-sm font-medium">
+                <a href="index.html" class="hover:text-[#B67D46] transition">Recherche</a>
+                <a href="parfum.html" class="hover:text-[#B67D46] transition">Fiche & Dupes</a>
+                <a href="atelier.html" class="px-4 py-2 rounded-full btn-amber">Créer mon parfum</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contenu principal -->
+    <main class="flex-1 max-w-5xl w-full mx-auto px-6 py-10">
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="border-t border-stone-200 py-6 text-center text-xs text-stone-500">
+        Dalia — Projet Trophée NSI · Recherche, alternatives accessibles et atelier olfactif.
+    </footer>
+</body>
+</html>
